@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ChurnModel
 
 Customer Churn Prediction
