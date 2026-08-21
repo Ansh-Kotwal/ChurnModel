@@ -11,13 +11,12 @@ Project Overview
 A machine learning project that predicts whether a bank customer is likely to churn (leave the bank) using customer demographic, account, and engagement data.
 
 ## Project Overview
->>>>>>> 21b27d5 (Readme)
 
 Customer churn directly affects retention, revenue, and customer acquisition costs. This project builds a classification pipeline to identify customers who are more likely to exit, allowing a bank to prioritize retention efforts toward higher-risk customers.
 
 The project covers the complete workflow from exploratory data analysis and feature engineering to model benchmarking and hyperparameter tuning.
 
-<<<<<<< HEAD
+
 Dataset
 
 The dataset contains 10,000 customer records with customer profile and banking-related attributes.
